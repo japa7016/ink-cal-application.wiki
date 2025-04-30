@@ -11,7 +11,6 @@ The video walks through:
 1. **System Design** – how the whole system is working  
 2. **e-paper Display** – quick live demo of how my script is catching events and displaying on display.
 
-3. **Feature Z** – highlight of the final result (graphs on e-paper, etc.)
 
 ---
 
